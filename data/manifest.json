@@ -1,0 +1,21 @@
+{
+  "seed": 20261125,
+  "synthetic": true,
+  "institutions": 72,
+  "assets": 35,
+  "contracts": 760,
+  "holdings": 1095,
+  "scenarios": 192,
+  "groups": [
+    "BASE",
+    "EQUITY_CRASH",
+    "CRYPTO_CRASH",
+    "SOVEREIGN_STRESS",
+    "LIQUIDITY_RUN",
+    "WRONG_WAY",
+    "JOINT_DEFAULT",
+    "RECOVERY"
+  ],
+  "units": "USD nominal",
+  "scenario_label_usage": "reporting only; no target-derived rules"
+}

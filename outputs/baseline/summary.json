@@ -1,0 +1,63 @@
+{
+  "BASE": {
+    "scenarios": 24,
+    "mean_shortfall_usd": 0.0,
+    "p95_shortfall_usd": 0.0,
+    "max_defaults": 0,
+    "nonconverged": 0
+  },
+  "CRYPTO_CRASH": {
+    "scenarios": 24,
+    "mean_shortfall_usd": 22212.15,
+    "p95_shortfall_usd": 0.0,
+    "max_defaults": 1,
+    "nonconverged": 0
+  },
+  "EQUITY_CRASH": {
+    "scenarios": 24,
+    "mean_shortfall_usd": 0.0,
+    "p95_shortfall_usd": 0.0,
+    "max_defaults": 0,
+    "nonconverged": 0
+  },
+  "JOINT_DEFAULT": {
+    "scenarios": 24,
+    "mean_shortfall_usd": 55740695.52,
+    "p95_shortfall_usd": 84318061.05,
+    "max_defaults": 2,
+    "nonconverged": 0
+  },
+  "LIQUIDITY_RUN": {
+    "scenarios": 24,
+    "mean_shortfall_usd": 498506.9,
+    "p95_shortfall_usd": 1660922.15,
+    "max_defaults": 1,
+    "nonconverged": 0
+  },
+  "RECOVERY": {
+    "scenarios": 24,
+    "mean_shortfall_usd": 0.0,
+    "p95_shortfall_usd": 0.0,
+    "max_defaults": 0,
+    "nonconverged": 0
+  },
+  "SOVEREIGN_STRESS": {
+    "scenarios": 24,
+    "mean_shortfall_usd": 0.0,
+    "p95_shortfall_usd": 0.0,
+    "max_defaults": 0,
+    "nonconverged": 0
+  },
+  "WRONG_WAY": {
+    "scenarios": 24,
+    "mean_shortfall_usd": 53660116.29,
+    "p95_shortfall_usd": 74338416.31,
+    "max_defaults": 3,
+    "nonconverged": 0
+  },
+  "total_scenarios": 192,
+  "all_converged": true,
+  "max_shortfall_usd": 84318061.05,
+  "max_terminal_defaults": 3,
+  "reference_only": true
+}
